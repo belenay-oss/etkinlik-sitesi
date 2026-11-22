@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Paneli - Etkinlik Ekle</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>🎟️ BiletSitesi</h2>
+            <div>
+                <a href="index.html">Ana Sayfa</a>
+                <a href="admin.html">Admin</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="admin-form-alani">
+        <form id="etkinlikForm">
+            <fieldset class="etkinlik-fieldset">
+                <legend>Etkinlik Ekleme Formu</legend>
+
+                <div class="form-satir">
+                    <label for="etkinlikAdi">Etkinlik Adı :</label>
+                    <div class="form-alan">
+                        <input type="text" id="etkinlikAdi" placeholder="Örn: Akustik Konser" required>
+                    </div>
+                </div>
+
+                <div class="form-satir">
+                    <label for="etkinlikTarihi">Etkinlik Tarihi :</label>
+                    <div class="form-alan">
+                        <input type="text" id="etkinlikTarihi" placeholder="Örn: 15 Haziran 2026" required>
+                    </div>
+                </div>
+
+                <div class="form-satir">
+                    <label for="etkinlikFiyati">Bilet Fiyatı :</label>
+                    <div class="form-alan">
+                        <input type="number" id="etkinlikFiyati" placeholder="Örn: 350" required>
+                    </div>
+                </div>
+
+                <div class="form-satir">
+                    <label for="etkinlikMekan">Mekan / Sahne :</label>
+                    <div class="form-alan">
+                        <input type="text" id="etkinlikMekan" placeholder="Örn: Açıkhava Sahnesi">
+                    </div>
+                </div>
+
+                <div class="form-satir">
+                    <label for="etkinlikAciklama">Açıklama :</label>
+                    <div class="form-alan">
+                        <textarea id="etkinlikAciklama" rows="4" placeholder="Etkinlik detaylarını yazın..."></textarea>
+                    </div>
+                </div>
+
+                <div class="form-satir form-aksiyon-satir">
+                    <label>İşlem :</label>
+                    <div class="form-alan">
+                        <button type="submit">Etkinliği Kaydet</button>
+                    </div>
+                </div>
+            </fieldset>
+        </form>
+    </main>
+
+    <!-- JS haftaya eklenecek -->
+    <!-- <script src="js/admin.js"></script> -->
+</body>
+</html>

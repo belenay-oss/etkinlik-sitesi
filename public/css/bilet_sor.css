@@ -1,0 +1,213 @@
+/* Sayfa Kapsayıcısı */
+.bilet-liste-sayfa {
+    max-width: 960px;
+    margin: 40px auto;
+    padding: 0 24px;
+    text-align: left;
+}
+
+/* Üst Sorgu Çubuğu */
+.sorgu-bar-alani {
+    margin-bottom: 36px;
+}
+
+.sorgu-bar-alani h2 {
+    margin: 0 0 12px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.sorgu-bar {
+    display: flex;
+    gap: 10px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    padding: 12px;
+}
+
+.sorgu-bar input {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 0;
+    font-size: 14px;
+    font-family: inherit;
+    color: #0f172a;
+}
+
+.sorgu-bar input:focus {
+    outline: none;
+    border-color: #1e293b;
+}
+
+.sorgu-bar button {
+    padding: 10px 24px;
+    background: #1e293b;
+    color: #ffffff;
+    border: 1px solid #1e293b;
+    border-radius: 0;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.sorgu-bar button:hover {
+    background: #0f172a;
+}
+
+/* Liste Bölümleri */
+.liste-bolum {
+    margin-bottom: 36px;
+}
+
+.liste-baslik-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.liste-baslik-bar h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.liste-sayac {
+    font-size: 12.5px;
+    color: #64748b;
+    font-weight: 600;
+}
+
+/* Estetik Liste Tablosu */
+.estetik-liste {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+}
+
+.liste-ust-satir,
+.liste-veri-satir {
+    display: grid;
+    grid-template-columns: 2.2fr 1.1fr 1.3fr 1fr 0.9fr;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 18px;
+}
+
+.liste-ust-satir {
+    background: #f8fafc;
+    border-bottom: 1px solid #cbd5e1;
+    font-size: 12px;
+    font-weight: 700;
+    color: #475569;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.liste-veri-satir {
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+    color: #1e293b;
+    transition: background-color 0.15s ease;
+}
+
+.liste-veri-satir:last-child {
+    border-bottom: none;
+}
+
+.liste-veri-satir:hover {
+    background: #f8fafc;
+}
+
+.liste-veri-satir.satir-gecmis {
+    color: #64748b;
+}
+
+/* Hücre Detayları */
+.hucre-etkinlik,
+.hucre-tarih {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.hucre-etkinlik strong {
+    font-size: 14.5px;
+    color: #0f172a;
+}
+
+.satir-gecmis .hucre-etkinlik strong {
+    color: #475569;
+}
+
+.hucre-etkinlik span,
+.hucre-tarih span {
+    font-size: 12.5px;
+    color: #64748b;
+}
+
+.hucre-kod {
+    font-family: monospace;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.hucre-tarih strong {
+    font-size: 13.5px;
+    font-weight: 600;
+}
+
+.hucre-koltuk {
+    font-size: 13.5px;
+}
+
+/* Durum Rozetleri */
+.rozet-aktif,
+.rozet-gecmis {
+    display: inline-block;
+    padding: 3px 9px;
+    font-size: 11.5px;
+    font-weight: 700;
+}
+
+.rozet-aktif {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+}
+
+.rozet-gecmis {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+}
+
+/* Bilet Yok Notu */
+.liste-bos-not {
+    padding: 22px 18px;
+    font-size: 14px;
+    color: #64748b;
+    text-align: center;
+    background: #ffffff;
+}
+
+/* Mobil Uyum */
+@media (max-width: 768px) {
+    .sorgu-bar {
+        flex-direction: column;
+    }
+
+    .liste-ust-satir {
+        display: none;
+    }
+
+    .liste-veri-satir {
+        grid-template-columns: 1fr;
+        gap: 6px;
+        padding: 14px 16px;
+    }
+}

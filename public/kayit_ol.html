@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Üye Ol - BiletAl</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/kayit.css">
+</head>
+<body>
+    <header>
+        <nav class="ust-menu">
+            <a href="index.html" class="logo">🎟️ BiletAl</a>
+
+            <div class="nav-linkler">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="bilet_sorgulama.html">Bilet Sorgula</a>
+                <a href="iletisim.html">İletişim</a>
+                <a href="giris.html">Giriş Yap</a>
+                <a href="kayıt_ol.html">Üye Ol</a>
+                <a href="admin.html" class="nav-admin">Admin</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="modern-kayit-sayfa">
+        <div class="modern-kayit-kart">
+            <div class="kart-baslik">
+                <span class="kart-rozet">🎟️ BiletAl Hesabı</span>
+                <h2>Aramıza Katılın</h2>
+                <p>Etkinlik biletlerinizi kolayca almak ve takip etmek için hesap oluşturun.</p>
+            </div>
+
+            <form id="kayitForm" class="modern-form">
+                <div class="input-grup">
+                    <label for="kayitAdSoyad">Ad Soyad</label>
+                    <div class="input-kapsayici">
+                        <span class="input-ikon">👤</span>
+                        <input type="text" id="kayitAdSoyad" placeholder="Adınız Soyadınız" required>
+                    </div>
+                </div>
+
+                <div class="input-grup">
+                    <label for="kayitEposta">E-Posta Adresi</label>
+                    <div class="input-kapsayici">
+                        <span class="input-ikon">✉️</span>
+                        <input type="email" id="kayitEposta" placeholder="ornek@mail.com" required>
+                    </div>
+                </div>
+
+                <div class="input-grup">
+                    <label for="kayitSifre">Şifre</label>
+                    <div class="input-kapsayici">
+                        <span class="input-ikon">🔒</span>
+                        <input type="password" id="kayitSifre" placeholder="En az 6 karakter" required>
+                    </div>
+                </div>
+
+                <div class="input-grup">
+                    <label for="kayitSifreTekrar">Şifre Tekrar</label>
+                    <div class="input-kapsayici">
+                        <span class="input-ikon">🔑</span>
+                        <input type="password" id="kayitSifreTekrar" placeholder="Şifrenizi tekrar girin" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="modern-kayit-btn">Kayıt Ol</button>
+            </form>
+
+            <div class="kart-alt">
+                <p>Zaten bir hesabınız var mı? <a href="giris.html">Giriş Yap</a></p>
+            </div>
+        </div>
+    </main>
+
+    <!-- <script src="js/kayit.js"></script> -->
+</body>
+</html>

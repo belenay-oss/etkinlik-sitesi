@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - BiletAl</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/iletisim.css">
+</head>
+<body>
+    <header>
+        <nav class="ust-menu">
+            <a href="index.html" class="logo">🎟️ BiletAl</a>
+
+            <div class="nav-linkler">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="bilet_sorgulama.html">Bilet Sorgula</a>
+                <a href="iletisim.html">İletişim</a>
+                <a href="giris.html">Giriş Yap</a>
+                <a href="kayit_ol.html">Üye Ol</a>
+                <a href="admin.html" class="nav-admin">Admin</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="modern-iletisim-sayfa">
+        <div class="modern-iletisim-kart">
+            <div class="iletisim-baslik">
+                <span class="kart-rozet">✉️ Destek & İletişim</span>
+                <h2>Bize Ulaşın</h2>
+                <p>Biletleriniz, etkinlikler veya önerileriniz hakkında e-posta ile bize mesaj gönderebilirsiniz.</p>
+            </div>
+
+            <!-- Doğrudan E-Posta Bilgi Bandı -->
+            <div class="eposta-bilgi-kutusu">
+                <span class="eposta-ikon">📧</span>
+                <div>
+                    <small>Doğrudan Destek E-Postası</small>
+                    <a href="mailto:destek@biletal.com">destek@biletal.com</a>
+                </div>
+            </div>
+
+            <form id="iletisimForm" class="iletisim-form">
+                <div class="iki-sutun">
+                    <div class="input-grup">
+                        <label for="iletisimAdSoyad">Ad Soyad</label>
+                        <div class="input-kapsayici">
+                            <span class="input-ikon">👤</span>
+                            <input type="text" id="iletisimAdSoyad" placeholder="Adınız Soyadınız" required>
+                        </div>
+                    </div>
+
+                    <div class="input-grup">
+                        <label for="iletisimEposta">E-Posta Adresiniz</label>
+                        <div class="input-kapsayici">
+                            <span class="input-ikon">✉️</span>
+                            <input type="email" id="iletisimEposta" placeholder="ornek@mail.com" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-grup">
+                    <label for="iletisimKonu">Konu</label>
+                    <div class="input-kapsayici">
+                        <span class="input-ikon">📝</span>
+                        <input type="text" id="iletisimKonu" placeholder="Örn: Bilet iadesi veya etkinlik detayı" required>
+                    </div>
+                </div>
+
+                <div class="input-grup">
+                    <label for="iletisimMesaj">Mesajınız</label>
+                    <textarea id="iletisimMesaj" rows="5" placeholder="Bize iletmek istediğiniz mesajı buraya yazın..." required></textarea>
+                </div>
+
+                <button type="submit" class="modern-iletisim-btn">Mesajı Gönder</button>
+            </form>
+        </div>
+    </main>
+
+    <!-- <script src="js/iletisim.js"></script> -->
+</body>
+</html>

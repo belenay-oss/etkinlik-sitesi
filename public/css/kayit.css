@@ -1,0 +1,166 @@
+/* Sayfa Arka Planı ve Ortalama */
+.modern-kayit-sayfa {
+    min-height: calc(100vh - 62px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    box-sizing: border-box;
+    text-align: left;
+}
+
+/* Ana Kart */
+.modern-kayit-kart {
+    width: 100%;
+    max-width: 450px;
+    background: #ffffff;
+    border: 1px solid rgba(203, 213, 225, 0.8);
+    border-radius: 16px;
+    padding: 36px 32px 30px;
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08), 0 2px 6px rgba(15, 23, 42, 0.04);
+    box-sizing: border-box;
+}
+
+/* Üst Başlık ve Rozet */
+.kart-baslik {
+    text-align: center;
+    margin-bottom: 26px;
+}
+
+.kart-rozet {
+    display: inline-block;
+    background: #f1f5f9;
+    color: #334155;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+    letter-spacing: 0.3px;
+}
+
+.kart-baslik h2 {
+    margin: 0 0 8px;
+    font-size: 24px;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: -0.3px;
+}
+
+.kart-baslik p {
+    margin: 0;
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.5;
+}
+
+/* Form Alanları */
+.input-grup {
+    margin-bottom: 16px;
+}
+
+.input-grup label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 7px;
+}
+
+/* İkonlu Input Kapsayıcısı */
+.input-kapsayici {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-ikon {
+    position: absolute;
+    left: 14px;
+    font-size: 15px;
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+.input-kapsayici input {
+    width: 100%;
+    padding: 12px 14px 12px 42px;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #0f172a;
+    background: #f8fafc;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+.input-kapsayici input::placeholder {
+    color: #94a3b8;
+}
+
+.input-kapsayici input:focus {
+    outline: none;
+    background: #ffffff;
+    border-color: #1e293b;
+    box-shadow: 0 0 0 4px rgba(30, 41, 59, 0.08);
+}
+
+/* Kayıt Butonu */
+.modern-kayit-btn {
+    width: 100%;
+    margin-top: 8px;
+    padding: 13px;
+    background: #1e293b;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+    transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.modern-kayit-btn:hover {
+    background: #0f172a;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.22);
+}
+
+.modern-kayit-btn:active {
+    transform: translateY(0);
+}
+
+/* Alt Giriş Yap Alanı */
+.kart-alt {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid #f1f5f9;
+    text-align: center;
+}
+
+.kart-alt p {
+    margin: 0;
+    font-size: 13.5px;
+    color: #64748b;
+}
+
+.kart-alt a {
+    color: #0f172a;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.kart-alt a:hover {
+    text-decoration: underline;
+}
+
+/* Mobil Uyum */
+@media (max-width: 480px) {
+    .modern-kayit-kart {
+        padding: 28px 20px 24px;
+        border-radius: 12px;
+    }
+}

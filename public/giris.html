@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giriş Yap - BiletAl</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/giris.css">
+</head>
+<body>
+    <header>
+        <nav class="ust-menu">
+            <a href="index.html" class="logo">🎟️ BiletAl</a>
+
+            <div class="nav-linkler">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="bilet_sorgulama.html">Bilet Sorgula</a>
+                <a href="iletisim.html">İletişim</a>
+                <a href="giris.html">Giriş Yap</a>
+                <a href="kayit_ol.html">Üye Ol</a>
+                <a href="admin.html" class="nav-admin">Admin</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="modern-giris-sayfa">
+        <div class="modern-giris-kart">
+            <div class="kart-baslik">
+                <span class="kart-rozet">🎟️ BiletAl Hesabı</span>
+                <h2>Tekrar Hoş Geldiniz</h2>
+                <p>Biletlerinize erişmek ve hızlıca işlem yapmak için giriş yapın.</p>
+            </div>
+
+            <form id="girisForm" class="modern-form">
+                <div class="input-grup">
+                    <label for="girisEposta">E-Posta Adresi</label>
+                    <div class="input-kapsayici">
+                        <span class="input-ikon">✉️</span>
+                        <input type="email" id="girisEposta" placeholder="ornek@mail.com" required>
+                    </div>
+                </div>
+
+                <div class="input-grup">
+                    <div class="etiket-satir">
+                        <label for="girisSifre">Şifre</label>
+                        <a href="#" class="sifre-unuttum">Şifremi unuttum</a>
+                    </div>
+                    <div class="input-kapsayici">
+                        <span class="input-ikon">🔒</span>
+                        <input type="password" id="girisSifre" placeholder="••••••••" required>
+                    </div>
+                </div>
+
+                <div class="hatirla-satir">
+                    <label class="checkbox-etiket">
+                        <input type="checkbox" id="beniHatirla">
+                        <span>Beni hatırla</span>
+                    </label>
+                </div>
+
+                <button type="submit" class="modern-giris-btn">Giriş Yap</button>
+            </form>
+
+            <div class="kart-alt">
+                <p>Henüz hesabınız yok mu? <a href="kayıt_ol.html">Hemen Üye Ol</a></p>
+            </div>
+        </div>
+    </main>
+
+    <!-- <script src="js/giris.js"></script> -->
+</body>
+</html>

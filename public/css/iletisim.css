@@ -1,0 +1,200 @@
+/* Sayfa Arka Planı ve Ortalama */
+.modern-iletisim-sayfa {
+    min-height: calc(100vh - 62px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    box-sizing: border-box;
+    text-align: left;
+}
+
+/* Ana İletişim Kartı */
+.modern-iletisim-kart {
+    width: 100%;
+    max-width: 600px;
+    background: #ffffff;
+    border: 1px solid rgba(203, 213, 225, 0.8);
+    border-radius: 16px;
+    padding: 36px 34px 32px;
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08), 0 2px 6px rgba(15, 23, 42, 0.04);
+    box-sizing: border-box;
+}
+
+/* Başlık ve Rozet */
+.iletisim-baslik {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.kart-rozet {
+    display: inline-block;
+    background: #f1f5f9;
+    color: #334155;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+    letter-spacing: 0.3px;
+}
+
+.iletisim-baslik h2 {
+    margin: 0 0 8px;
+    font-size: 24px;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: -0.3px;
+}
+
+.iletisim-baslik p {
+    margin: 0;
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.5;
+}
+
+/* Doğrudan E-Posta Bilgi Kutusu */
+.eposta-bilgi-kutusu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin-bottom: 24px;
+}
+
+.eposta-ikon {
+    font-size: 20px;
+}
+
+.eposta-bilgi-kutusu small {
+    display: block;
+    font-size: 11.5px;
+    color: #64748b;
+    font-weight: 600;
+}
+
+.eposta-bilgi-kutusu a {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+    text-decoration: none;
+}
+
+.eposta-bilgi-kutusu a:hover {
+    text-decoration: underline;
+}
+
+/* İki Sütunlu Satır */
+.iki-sutun {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.input-grup {
+    margin-bottom: 16px;
+}
+
+.input-grup label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 7px;
+}
+
+/* İkonlu Input Kapsayıcısı */
+.input-kapsayici {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-ikon {
+    position: absolute;
+    left: 14px;
+    font-size: 15px;
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+.input-kapsayici input,
+.input-grup textarea {
+    width: 100%;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #0f172a;
+    background: #f8fafc;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+.input-kapsayici input {
+    padding: 12px 14px 12px 42px;
+}
+
+.input-grup textarea {
+    padding: 12px 14px;
+    resize: vertical;
+    min-height: 110px;
+    line-height: 1.5;
+}
+
+.input-kapsayici input::placeholder,
+.input-grup textarea::placeholder {
+    color: #94a3b8;
+}
+
+.input-kapsayici input:focus,
+.input-grup textarea:focus {
+    outline: none;
+    background: #ffffff;
+    border-color: #1e293b;
+    box-shadow: 0 0 0 4px rgba(30, 41, 59, 0.08);
+}
+
+/* Gönder Butonu */
+.modern-iletisim-btn {
+    width: 100%;
+    margin-top: 6px;
+    padding: 13px;
+    background: #1e293b;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+    transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.modern-iletisim-btn:hover {
+    background: #0f172a;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.22);
+}
+
+.modern-iletisim-btn:active {
+    transform: translateY(0);
+}
+
+/* Mobil Uyum */
+@media (max-width: 600px) {
+    .modern-iletisim-kart {
+        padding: 28px 20px 24px;
+        border-radius: 12px;
+    }
+
+    .iki-sutun {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biletlerim ve Bilet Sorgulama - BiletAl</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bilet_sor.css">
+</head>
+<body>
+    <header>
+        <nav class="ust-menu">
+            <a href="index.html" class="logo">🎟️ BiletAl</a>
+
+            <div class="nav-linkler">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="iletisim.html">İletişim</a>
+                <a href="giris.html">Giriş Yap</a>
+                <a href="kayit_ol.html">Üye Ol</a>
+                <a href="admin.html" class="nav-admin">Admin</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="bilet-liste-sayfa">
+        <!-- Üstte Tek Satırlık Sade Sorgu Barı -->
+        <section class="sorgu-bar-alani">
+            <h2>Bilet Sorgulama</h2>
+            <form id="biletSorgulaForm" class="sorgu-bar">
+                <input type="text" id="biletKodu" placeholder="Bilet Kodu (Örn: BLT-2026-104)" required>
+                <input type="email" id="sorguEposta" placeholder="E-Posta Adresiniz" required>
+                <button type="submit">Bileti Sorgula</button>
+            </form>
+        </section>
+
+        <!-- Güncel Biletler Listesi -->
+        <section class="liste-bolum">
+            <div class="liste-baslik-bar">
+                <h3>Güncel Biletlerim</h3>
+                <span class="liste-sayac">1 Bilet</span>
+            </div>
+
+            <div class="estetik-liste">
+                <!-- Sütun Başlıkları -->
+                <div class="liste-ust-satir">
+                    <span>Etkinlik & Mekan</span>
+                    <span>Bilet Kodu</span>
+                    <span>Tarih & Saat</span>
+                    <span>Koltuk</span>
+                    <span>Durum</span>
+                </div>
+
+                <!-- Liste Satırları -->
+                <div id="guncelBiletler">
+                    <div class="liste-veri-satir">
+                        <div class="hucre-etkinlik">
+                            <strong>Akustik Rock Gecesi</strong>
+                            <span>CSO Ada Ankara - Ana Salon</span>
+                        </div>
+                        <div class="hucre-kod">BLT-2026-104</div>
+                        <div class="hucre-tarih">
+                            <strong>18 Aralık 2026</strong>
+                            <span>Saat: 20:30</span>
+                        </div>
+                        <div class="hucre-koltuk">B-12 (1 Adet)</div>
+                        <div class="hucre-durum">
+                            <span class="rozet-aktif">Aktif</span>
+                        </div>
+                    </div>
+
+                    <!-- Güncel bilet yoksa görünecek not -->
+                    <div class="liste-bos-not" style="display: none;">
+                        Güncel biletiniz bulunmamaktadır.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Geçmiş Biletler Listesi -->
+        <section class="liste-bolum">
+            <div class="liste-baslik-bar">
+                <h3>Geçmiş Biletlerim</h3>
+                <span class="liste-sayac">1 Bilet</span>
+            </div>
+
+            <div class="estetik-liste">
+                <div class="liste-ust-satir">
+                    <span>Etkinlik & Mekan</span>
+                    <span>Bilet Kodu</span>
+                    <span>Tarih & Saat</span>
+                    <span>Koltuk</span>
+                    <span>Durum</span>
+                </div>
+
+                <div id="gecmisBiletler">
+                    <div class="liste-veri-satir satir-gecmis">
+                        <div class="hucre-etkinlik">
+                            <strong>Klasik Müzik Akşamı</strong>
+                            <span>Bilkent Konser Salonu</span>
+                        </div>
+                        <div class="hucre-kod">BLT-2026-042</div>
+                        <div class="hucre-tarih">
+                            <strong>14 Ekim 2026</strong>
+                            <span>Saat: 19:30</span>
+                        </div>
+                        <div class="hucre-koltuk">A-05 (2 Adet)</div>
+                        <div class="hucre-durum">
+                            <span class="rozet-gecmis">Tamamlandı</span>
+                        </div>
+                    </div>
+
+                    <!-- Geçmiş bilet yoksa görünecek not -->
+                    <div class="liste-bos-not" style="display: none;">
+                        Geçmiş bilet kaydınız bulunmamaktadır.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- <script src="js/bilet_sorgulama.js"></script> -->
+</body>
+</html>

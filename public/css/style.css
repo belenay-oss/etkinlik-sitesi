@@ -55,3 +55,50 @@ main{
     background: #0056b3;
 }
 
+/* Üst Menü Linkleri - Buton Görünümü */
+.nav-linkler {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.nav-linkler a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    transition: all 0.18s ease;
+    white-space: nowrap;
+}
+
+.nav-linkler a:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.28);
+    transform: translateY(-1px);
+}
+
+/* Aktif sayfa veya Admin butonu vurgusu */
+.nav-linkler a.aktif-sayfa {
+    background: #ffffff;
+    color: #0f172a;
+    border-color: #ffffff;
+}
+
+.nav-linkler a.nav-admin {
+    background: #334155;
+    border-color: #64748b;
+    color: #f8fafc;
+}
+
+.nav-linkler a.nav-admin:hover {
+    background: #ffffff;
+    color: #0f172a;
+    border-color: #ffffff;
+}

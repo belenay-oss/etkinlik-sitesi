@@ -61,3 +61,8 @@ cd etkinlik-sitesi
 - [ ] Express sunucusu ve sayfaların veritabanından veri çekmesi
 - [ ] İstemci tarafı JavaScript (vitrin geçişleri, şifre doğrulama, liste doldurma)
 - [ ] Admin girişi için kimlik doğrulama ve yetki kontrolü
+      
+## Haftalık Proje Videoları
+
+Haftalık proje videolarının tamamı: [Drive klasörü](https://drive.google.com/drive/folders/1ksxwHQ1AIBguvJk5pYp2TQIKODjXKk2z?usp=drive_link)
+

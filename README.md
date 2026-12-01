@@ -1,4 +1,5 @@
 # 🎟️ BiletAl
+> **Not:** 1. hafta proje tanıtım videosu, o hafta şehir dışında olduğum için geç yüklenmiştir. Anlayışınız için teşekkür ederim.
 
 Etkinlik bileti satışı ve sorgulaması için geliştirilen web sitesi projesi. Ön yüz (HTML & CSS) iskeleti hazırdır; Node.js, Express ve MySQL ile veritabanı entegrasyonu ve JavaScript etkileşimleri üzerinde çalışılmaktadır.
 

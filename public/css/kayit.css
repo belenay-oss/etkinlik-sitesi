@@ -156,6 +156,30 @@
 .kart-alt a:hover {
     text-decoration: underline;
 }
+/* Form içi bildirim kutusu */
+.form-mesaj {
+    display: none;
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 14px;
+    line-height: 1.4;
+}
+
+.form-mesaj.hata {
+    display: block;
+    background-color: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+
+.form-mesaj.basari {
+    display: block;
+    background-color: #ecfdf5;
+    color: #047857;
+    border: 1px solid #a7f3d0;
+}
 
 /* Mobil Uyum */
 @media (max-width: 480px) {

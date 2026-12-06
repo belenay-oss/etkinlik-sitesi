@@ -10,11 +10,14 @@ header nav{
     display: flex;
     padding: 15px 30px;
     justify-content: space-between;
+    
+    
 }
 
 header nav a{
     color: white;
     font-weight: bold;
+    text-decoration:none ;
 }
 
 header nav a:hover {
